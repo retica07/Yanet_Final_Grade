@@ -79,7 +79,6 @@ h2 {
   max-height: 500px;
   margin: 10px auto;
   margin-top: -20px;
-   cursor: url('https://github.com/Thinkful-Ed/js-dev-final-capstone-starter/blob/main/assets/mallet.png?raw=true') 24 24, pointer;
 }
 
 .hole {
@@ -89,8 +88,6 @@ h2 {
   overflow: hidden;
   transform: scale(1.2); 
 }
-
-
 
 .mole {
   position: absolute;
@@ -118,6 +115,13 @@ h2 {
   background-size: 50%;
   z-index: 2;
   pointer-events: none;
+}
+
+.grid, 
+.hole, 
+.mole, 
+.hole::after {
+    cursor: url('../assets/mallet-medium.png') 36 36, pointer !important;
 }
 
 @media (max-width: 600px) {
